@@ -4,17 +4,17 @@
 
 | Server Owner | Created At | Verification Level | Channels | Roles |
 | --- | --- | --- | --- | --- |
-| Betaruga | 28.03.2023 02:09:22.542 UTC | None | 28 | 14 |
+| Betaruga | 28.03.2023 02:09:22.542 UTC | None | 28 | 15 |
 
 ```text
 Discord Server ID: 1090080158691643422
 Emojis: 64
 Soundboards: 24
-Members (except bots): 201 (dated on: 21.11.2026)
-Messages: 467.007K public results
+Members (except bots): 200 (dated on: 21.11.2026)
+Messages: 475.675K public results
 ```
 
-***IMPORTANT!: Please note this server is only for 18+ adults due to safety reasons. Always read the rules below before you join the server.***
+***IMPORTANT!: Please note this server is only for 18+ adults and also contents under PG-13 due to safety reasons. Always read the rules below before you join the server.***
 
 Join the server: <https://discord.gg/UcFqCkgJ8P> (no expiry date, directs into about-thepatakis)
 
@@ -57,8 +57,8 @@ The bots are in the server are following:
 Each bots have their own privacy policies.
 
 > [!WARNING]
-> Remember you cannot delete the bots messages after you sent the message with original social media link, command via translator and FredBoat.
-> If you want to delete bots messages for compliance reasons, please contact moderators or admins to request delete the bot messages.
+> Remember you cannot delete the bots messages after you sent the message with original social media link, command via translator and Jockie Music.
+> If you want to delete bots messages for your compliance reasons, please contact moderators or admins to request delete the bot messages.
 
 ## Channels
 
@@ -78,7 +78,10 @@ art, wips-sketches, writing, oc-chat
 Voice Channels (2):
 Let's hang!, Alternate-Voice-Chat
 
-Three private channels were hidden to selected roles with limited permissions, not available to everyone for public.
+Three private channels were restricted to selected roles with limited permissions, it is not available to everyone for public view.
+Since 21.11.2026, categories of text channels, art & creative stuff and voice channels are now restricted access to only verified members after proved introduction with age proof. 
+
+To access all text channels, you need to make an introduction first with your first name and age only for mandatory reason, optional like additional details are okay.
 ```
 
 | Text channels | Description | Channel creation date | Threads count | Pinned messages count |
