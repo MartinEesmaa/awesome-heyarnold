@@ -10,7 +10,7 @@
 Discord Server ID: 1090080158691643422
 Emojis: 64
 Soundboards: 24
-Members (except bots): 200 (dated on: 21.11.2026)
+Members (except bots): 200 (dated on: 04.12.2026)
 Messages: 475.675K public results
 ```
 
